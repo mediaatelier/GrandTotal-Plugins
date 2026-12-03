@@ -16,5 +16,7 @@
 	<array>
 		<string>import</string>
 	</array>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Import%20Menu/Import%20Invoices.grandtotalplugin.zip</string>
 </dict>
 </plist>

@@ -29,5 +29,7 @@
 	<array>
 		<string>sendtomenu</string>
 	</array>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Send%20To%20Menu/Send%20to%20Xero.grandtotalplugin.zip</string>
 </dict>
 </plist>

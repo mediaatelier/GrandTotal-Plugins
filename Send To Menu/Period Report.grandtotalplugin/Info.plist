@@ -54,5 +54,7 @@
 
     <key>copyright</key>
     <string>© 2026 Media Atelier</string>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Send%20To%20Menu/Period%20Report.grandtotalplugin.zip</string>
 </dict>
 </plist>

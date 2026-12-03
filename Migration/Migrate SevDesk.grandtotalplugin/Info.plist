@@ -18,5 +18,7 @@
 	<string>https://hilfe.sevdesk.de/de/articles/9374740-wo-finde-ich-meinen-api-token-in-sevdesk</string>
 	<key>MenuName</key>
 	<string>SevDesk</string>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Migration/Migrate%20SevDesk.grandtotalplugin.zip</string>
 </dict>
 </plist>

@@ -16,5 +16,7 @@
 		<string>invoices</string>
 		<string>templates</string>
 	</array>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Documents/Update%20Catalog%20Items.grandtotalplugin.zip</string>
 </dict>
 </plist>

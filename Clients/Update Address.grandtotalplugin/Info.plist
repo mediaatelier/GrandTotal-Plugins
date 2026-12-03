@@ -14,5 +14,7 @@
 	<array>
 		<string>clients</string>
 	</array>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Clients/Update%20Address.grandtotalplugin.zip</string>
 </dict>
 </plist>

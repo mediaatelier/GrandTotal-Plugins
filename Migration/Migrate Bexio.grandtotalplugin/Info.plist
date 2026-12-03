@@ -18,5 +18,7 @@
 	<string>https://docs.bexio.com/#section/Authentication</string>
 	<key>MenuName</key>
 	<string>Bexio</string>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Migration/Migrate%20Bexio.grandtotalplugin.zip</string>
 </dict>
 </plist>

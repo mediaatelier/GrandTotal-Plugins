@@ -77,5 +77,7 @@
 	<array>
 		<string>timeimporter</string>
 	</array>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Time%20Importer/daylio.grandtotalplugin.zip</string>
 </dict>
 </plist>

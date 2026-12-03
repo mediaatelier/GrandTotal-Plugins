@@ -14,5 +14,7 @@
 	<array>
 		<string>e-invoice</string>
 	</array>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/E-Invoice/Save%20as%20PDF.grandtotalplugin.zip</string>
 </dict>
 </plist>

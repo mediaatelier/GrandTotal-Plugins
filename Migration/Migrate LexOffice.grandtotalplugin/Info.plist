@@ -18,5 +18,7 @@
 	<string>https://app.lexoffice.de/addons/public-api</string>
 	<key>MenuName</key>
 	<string>LexOffice</string>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Migration/Migrate%20LexOffice.grandtotalplugin.zip</string>
 </dict>
 </plist>

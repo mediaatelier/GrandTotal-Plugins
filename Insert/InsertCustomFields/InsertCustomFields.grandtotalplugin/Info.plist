@@ -17,5 +17,7 @@
 		<string>insertInvoice</string>
 		<string>insertEstimate</string>
 	</array>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Insert/InsertCustomFields/InsertCustomFields.grandtotalplugin.zip</string>
 </dict>
 </plist>

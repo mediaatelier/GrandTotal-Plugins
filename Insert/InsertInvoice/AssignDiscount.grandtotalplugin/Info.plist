@@ -14,5 +14,7 @@
 	<array>
 		<string>insertInvoice</string>
 	</array>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Insert/InsertInvoice/AssignDiscount.grandtotalplugin.zip</string>
 </dict>
 </plist>

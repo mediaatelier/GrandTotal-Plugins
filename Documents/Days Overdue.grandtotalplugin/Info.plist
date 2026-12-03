@@ -14,5 +14,7 @@
 	<array>
 		<string>invoices</string>
 	</array>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Documents/Days%20Overdue.grandtotalplugin.zip</string>
 </dict>
 </plist>

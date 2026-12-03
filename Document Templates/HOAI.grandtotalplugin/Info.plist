@@ -28,5 +28,7 @@
 	<array>
 		<string>documenttemplate</string>
 	</array>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Document%20Templates/HOAI.grandtotalplugin.zip</string>
 </dict>
 </plist>
