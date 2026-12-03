@@ -33,5 +33,13 @@ function evaluate(row)
 	// 1167.5), round half up, then format with exactly two decimals
 	var cents = Math.round(Number((quantity * unitPrice * duration * 100).toFixed(6)));
 	var amount = (cents / 100).toFixed(2);
-	return { amount: amount, warnings: {} };
+	// the line's calculation for the <calculation/> placeholder ("3 × 7 days");
+	// formattedNumber() exists from GrandTotal 10.1 on
+	var derived = {};
+	if (typeof formattedNumber == "function")
+	{
+		var unit = String(values.unit == null ? "" : values.unit);
+		derived.calculation = formattedNumber(quantity) + " × " + formattedNumber(duration) + (unit.length > 0 ? " " + unit : "");
+	}
+	return { amount: amount, values: derived, warnings: {} };
 }
