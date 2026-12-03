@@ -12,8 +12,10 @@
 // amount. For m, cm and mm billedQuantity = totalArea with unitCode MTK, CMK
 // or MMK: the e-invoice line is total area x price per square unit.
 // GrandTotal stores amount, billedQuantity, unitCode and the derived values
-// (area per piece, totalArea, areaUnit, calculation) in the JSON and applies
-// the discount.
+// (pieceArea, totalArea, areaUnit, calculation) in the JSON and applies
+// the discount. The area per piece is pieceArea, not area: the placeholder
+// keys share one label table with the prefix "area", so a key "area" would
+// rename the placeholder submenu.
 
 var MESSAGES = {
 	de: { width: "Breite fehlt", length: "Länge fehlt" },
@@ -85,7 +87,7 @@ function evaluate(row)
 	var areaUnit = unit ? unit + "²" : "";
 	var totalArea = round2(quantity * area);
 	var amount = round2(totalArea * unitPrice);
-	var derived = { area: round2(area).toFixed(2), totalArea: totalArea.toFixed(2), areaUnit: areaUnit };
+	var derived = { pieceArea: round2(area).toFixed(2), totalArea: totalArea.toFixed(2), areaUnit: areaUnit };
 	if (width > 0 && length > 0)
 	{
 		derived.calculation = formattedNumber(quantity) + " × " + formattedNumber(width) + " × " + formattedNumber(length) + (unit ? " " + unit : "") + " = " + formattedNumber(totalArea, 2) + (areaUnit ? " " + areaUnit : "");

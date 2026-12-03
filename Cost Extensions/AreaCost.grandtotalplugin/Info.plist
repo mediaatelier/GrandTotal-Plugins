@@ -5,7 +5,7 @@
 	<key>CFBundleIdentifier</key>
 	<string>com.mediaatelier.areacost</string>
 	<key>CFBundleVersion</key>
-	<string>1.0</string>
+	<string>1.1</string>
 	<key>CellNib</key>
 	<string>AreaCostCell</string>
 	<key>CostFields</key>
@@ -98,7 +98,7 @@
 					<array>
 						<dict>
 							<key>key</key>
-							<string>area</string>
+							<string>pieceArea</string>
 							<key>type</key>
 							<string>Number</string>
 						</dict>
