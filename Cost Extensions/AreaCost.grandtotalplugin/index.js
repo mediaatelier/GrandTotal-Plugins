@@ -11,11 +11,14 @@
 // totalArea x unitPrice, rounded to cents, so the printed area x price is the
 // amount. For m, cm and mm billedQuantity = totalArea with unitCode MTK, CMK
 // or MMK: the e-invoice line is total area x price per square unit.
+// With a billed quantity the derived value billedUnit is the area unit (m²,
+// cm², mm²): GrandTotal prints it with the billed quantity in the layout's
+// quantity and unit placeholders, so quantity x price there is the amount.
 // GrandTotal stores amount, billedQuantity, unitCode and the derived values
-// (pieceArea, totalArea, areaUnit, calculation) in the JSON and applies
-// the discount. The area per piece is pieceArea, not area: the placeholder
-// keys share one label table with the prefix "area", so a key "area" would
-// rename the placeholder submenu.
+// (pieceArea, totalArea, areaUnit, billedUnit, calculation) in the JSON and
+// applies the discount. The area per piece is pieceArea, not area: the
+// placeholder keys share one label table with the prefix "area", so a key
+// "area" would rename the placeholder submenu.
 
 var MESSAGES = {
 	de: { width: "Breite fehlt", length: "Länge fehlt" },
@@ -97,6 +100,7 @@ function evaluate(row)
 	{
 		result.billedQuantity = totalArea.toFixed(2);
 		result.unitCode = CODES[unit];
+		derived.billedUnit = areaUnit;
 	}
 	return result;
 }
