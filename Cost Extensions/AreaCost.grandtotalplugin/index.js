@@ -19,6 +19,11 @@
 // applies the discount. The area per piece is pieceArea, not area: the
 // placeholder keys share one label table with the prefix "area", so a key
 // "area" would rename the placeholder submenu.
+// calculation reads "3 × 0,60 × 1,00 m = 1,80 m²" in the document's number
+// format: for m width and length with at least 2 decimals, more when the
+// value has more ("0,594 × 0,841 m"); for cm, mm and any other unit in the
+// natural format ("594 × 841 mm", "0,6 × 1"); the quantity as entered, the
+// total area always with 2 decimals.
 
 var MESSAGES = {
 	de: { width: "Breite fehlt", length: "Länge fehlt" },
@@ -55,6 +60,20 @@ function round2(n)
 }
 
 var CODES = { "m": "MTK", "cm": "CMK", "mm": "MMK" };
+
+// fraction digits of a width or length in the calculation: for m at least 2,
+// more when the value has more (0.6 -> 2, 0.594 -> 3, 1.1892 -> 4), counted
+// on 6 decimals so float noise does not count; for cm, mm and any other unit
+// undefined, so formattedNumber() keeps the natural format ("594 × 841 mm")
+function sizeDecimals(unit, n)
+{
+	if (unit !== "m") { return undefined; }
+	var s = n.toFixed(6);
+	var end = s.length;
+	while (s.charAt(end - 1) === "0") { end--; }
+	var digits = end - s.indexOf(".") - 1;
+	return digits > 2 ? digits : 2;
+}
 
 // the length unit of the item's unit text: "cm²", "CM2", "qm." -> cm, cm, m;
 // "" for any other text
@@ -93,7 +112,7 @@ function evaluate(row)
 	var derived = { pieceArea: round2(area).toFixed(2), totalArea: totalArea.toFixed(2), areaUnit: areaUnit };
 	if (width > 0 && length > 0)
 	{
-		derived.calculation = formattedNumber(quantity) + " × " + formattedNumber(width) + " × " + formattedNumber(length) + (unit ? " " + unit : "") + " = " + formattedNumber(totalArea, 2) + (areaUnit ? " " + areaUnit : "");
+		derived.calculation = formattedNumber(quantity) + " × " + formattedNumber(width, sizeDecimals(unit, width)) + " × " + formattedNumber(length, sizeDecimals(unit, length)) + (unit ? " " + unit : "") + " = " + formattedNumber(totalArea, 2) + (areaUnit ? " " + areaUnit : "");
 	}
 	var result = { amount: amount.toFixed(2), values: derived, warnings: warnings };
 	if (CODES[unit])
