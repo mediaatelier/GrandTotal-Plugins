@@ -278,7 +278,7 @@ function timedEntries() {
 					aWorkspaceID +
 					"/expenses/?page=" +
 					page +
-					"&userId=" +
+					"&user-id=" +
 					aUserID
 			);
 			for (aEntriesIndex in aEntries) {
