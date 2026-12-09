@@ -365,14 +365,20 @@ function timedEntries() {
 
 		var page = 1;
 		do {
+			var aReportFilter = {
+				dateRangeStart: aChunkStart.toISOString(),
+				dateRangeEnd: aChunkEnd.toISOString(),
+				detailedFilter: { page: page, pageSize: aPageSize },
+			};
+			// The free plan can't mark entries billable any more, so its new
+			// entries are all non-billable: there the report is requested
+			// without the billable filter (omitted = billable and non-billable).
+			if (!aIsFreePlan) {
+				aReportFilter.billable = true;
+			}
 			var aReport = httpPostJSON(
 				"https://reports.api.clockify.me/v1/workspaces/" + aWorkspaceID + "/reports/detailed",
-				{
-					dateRangeStart: aChunkStart.toISOString(),
-					dateRangeEnd: aChunkEnd.toISOString(),
-					billable: true,
-					detailedFilter: { page: page, pageSize: aPageSize },
-				}
+				aReportFilter
 			);
 
 			var aReportError = errorText(aReport);
@@ -405,7 +411,7 @@ function timedEntries() {
 				aItem = {};
 				aEntry = aEntries[aEntriesIndex];
 
-				if (aEntry["billable"] == 0) {
+				if (!aIsFreePlan && aEntry["billable"] == 0) {
 					continue;
 				}
 				if (!aEntry["timeInterval"]) {
@@ -438,6 +444,12 @@ function timedEntries() {
 					if (aCostRate == 0) {
 						aCostRate = aResolved.costRate;
 					}
+				}
+				// Nothing in Clockify has a rate (new projects on the free plan):
+				// GrandTotal's default rate of the document, which it asks for
+				// once because this script uses defaultRate. 0 if none was set.
+				if (aRate == 0) {
+					aRate = defaultRate;
 				}
 
 				aTagNames = [];
