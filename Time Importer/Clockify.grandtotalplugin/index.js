@@ -332,7 +332,9 @@ function timedEntries() {
 	// and 365 days on paid plans. Until 3.3 it was 180 days for everyone
 	// (Nov 2026: a Pro workspace missed everything older than six months).
 
-	var aIsFreePlan = aWorkspacePlan == "" || aWorkspacePlan == "FREE";
+	// Free plans may carry a suffix: "FREE_2026" (Dec 2026, until 3.6 that
+	// workspace was treated as paid and lost its non-billable entries)
+	var aIsFreePlan = aWorkspacePlan == "" || aWorkspacePlan.indexOf("FREE") == 0;
 	var aShortChunkDays = 30;
 	var aPeriodDays = aIsFreePlan ? 180 : 365;
 	var aPageSize = 1000;
