@@ -1,0 +1,9 @@
+"ReminderFee" = "Spese di sollecito";
+"Reminder fee" = "Spese di sollecito";
+"Follow-up type 1" = "Tipo di documento di follow-up 1";
+"Follow-up type 2" = "Tipo di documento di follow-up 2";
+"Follow-up type 3" = "Tipo di documento di follow-up 3";
+"Fee 1" = "Spese 1";
+"Fee 2" = "Spese 2";
+"Fee 3" = "Spese 3";
+"When a follow-up of one of these types is created, the fee is recorded as a negative payment on the invoice. Enter the type's name exactly as it appears in the New Follow-up menu. Types not listed here are charged nothing." = "Quando viene creato un documento di follow-up di uno di questi tipi, le spese vengono registrate come pagamento negativo sulla fattura. Inserire il nome del tipo esattamente come appare nel menu per creare i documenti di follow-up. Ai tipi non elencati qui non viene addebitato nulla.";

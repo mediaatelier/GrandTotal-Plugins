@@ -1,0 +1,9 @@
+"ReminderFee" = "Mahngebühr";
+"Reminder fee" = "Mahngebühr";
+"Follow-up type 1" = "Folgedokument-Art 1";
+"Follow-up type 2" = "Folgedokument-Art 2";
+"Follow-up type 3" = "Folgedokument-Art 3";
+"Fee 1" = "Gebühr 1";
+"Fee 2" = "Gebühr 2";
+"Fee 3" = "Gebühr 3";
+"When a follow-up of one of these types is created, the fee is recorded as a negative payment on the invoice. Enter the type's name exactly as it appears in the New Follow-up menu. Types not listed here are charged nothing." = "Beim Anlegen eines Folgedokuments dieser Arten wird die Gebühr als negative Zahlung an der Rechnung erfasst. Den Namen der Art genau so eintragen, wie er im Menü für neue Folgedokumente steht. Arten, die hier nicht stehen, bekommen keine Gebühr.";

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>com.mediaatelier.GrandTotal.reminderFee</string>
+	<key>CFBundleVersion</key>
+	<string>1.0</string>
+	<key>Globals</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<string>Erinnerung</string>
+			<key>label</key>
+			<string>Follow-up type 1</string>
+			<key>name</key>
+			<string>type1</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<real>2.5</real>
+			<key>label</key>
+			<string>Fee 1</string>
+			<key>name</key>
+			<string>fee1</string>
+			<key>type</key>
+			<string>number</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<string>2. Mahnung</string>
+			<key>label</key>
+			<string>Follow-up type 2</string>
+			<key>name</key>
+			<string>type2</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<real>5</real>
+			<key>label</key>
+			<string>Fee 2</string>
+			<key>name</key>
+			<string>fee2</string>
+			<key>type</key>
+			<string>number</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<string>3. Mahnung</string>
+			<key>label</key>
+			<string>Follow-up type 3</string>
+			<key>name</key>
+			<string>type3</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<real>10</real>
+			<key>label</key>
+			<string>Fee 3</string>
+			<key>name</key>
+			<string>fee3</string>
+			<key>type</key>
+			<string>number</string>
+		</dict>
+	</array>
+	<key>GlobalsInfo</key>
+	<string>When a follow-up of one of these types is created, the fee is recorded as a negative payment on the invoice. Enter the type's name exactly as it appears in the New Follow-up menu. Types not listed here are charged nothing.</string>
+	<key>GrandTotalMinimumVersion</key>
+	<real>10</real>
+	<key>URL</key>
+	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Insert/InsertFollowUp/ReminderFee.grandtotalplugin.zip</string>
+	<key>copyright</key>
+	<string>© 2026 Stefan Fürst</string>
+	<key>types</key>
+	<array>
+		<string>insertFollowUp</string>
+	</array>
+</dict>
+</plist>

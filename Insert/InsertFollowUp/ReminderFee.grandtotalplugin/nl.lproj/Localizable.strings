@@ -1,0 +1,9 @@
+"ReminderFee" = "Aanmaningskosten";
+"Reminder fee" = "Aanmaningskosten";
+"Follow-up type 1" = "Soort vervolgdocument 1";
+"Follow-up type 2" = "Soort vervolgdocument 2";
+"Follow-up type 3" = "Soort vervolgdocument 3";
+"Fee 1" = "Kosten 1";
+"Fee 2" = "Kosten 2";
+"Fee 3" = "Kosten 3";
+"When a follow-up of one of these types is created, the fee is recorded as a negative payment on the invoice. Enter the type's name exactly as it appears in the New Follow-up menu. Types not listed here are charged nothing." = "Wanneer een vervolgdocument van een van deze soorten wordt aangemaakt, worden de kosten als negatieve betaling op de factuur geboekt. Voer de naam van de soort precies zo in als in het menu voor nieuwe vervolgdocumenten. Voor soorten die hier niet staan, worden geen kosten berekend.";

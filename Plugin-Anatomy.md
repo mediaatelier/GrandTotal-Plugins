@@ -110,7 +110,7 @@ A symlink into that folder is enough — GrandTotal resolves symlinks and aliase
 </array>
 ```
 
-Every entry becomes a global variable in the script (`token` in the example). Keys per entry: `name` (required), `label`, `type`, `default`, `width`, plus `options` for `select`.
+Every entry becomes a global variable in the script (`token` in the example). Keys per entry: `name` (required), `label`, `type`, `default`, `width`, plus `options` for `select`. `default` is used until the user changes the setting, without the settings having been opened; for a `number` field give it as a number (`<real>2.5</real>`). Unlike `label` and `placeholder`, `default` is not localized.
 
 | `type` | Field |
 | --- | --- |
@@ -132,7 +132,7 @@ Unless a type says otherwise, the whole script is evaluated and the work happens
 | --- | --- | --- | --- |
 | `pluginsmenu` | Plugins menu | top level | — |
 | `invoices`, `estimates`, `templates`, `clients`, `items`, `projects`, `layouts`, `languages`, `catalogitems` | Context menu of that list | top level, selection via `query()` | Optionally an array of records; GrandTotal opens the last one. |
-| `insertInvoice`, `insertEstimate`, `insertProject`, `insertClient` | Automatically when such a record is created | top level | — |
+| `insertInvoice`, `insertEstimate`, `insertProject`, `insertClient`, `insertPayment`, `insertFollowUp` | Automatically when such a record is created | top level, new record via `query()` | — |
 | `costassistant` | Input assistant button on an item | top level, values from `Globals` | Object with `name`, `notes`, `quantity`, `unit`, `unitPrice`, `discount` |
 | `dynamiccost` | Dynamic cost item | top level, `query()` | Object with `cost`, optionally `unit`, `notes`, `title` |
 | `costextension` | Item of a document or the catalog | `evaluate(row)` | Object with `amount` (decimal string), optionally `warnings` |

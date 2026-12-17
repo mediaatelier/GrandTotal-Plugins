@@ -1,0 +1,9 @@
+"ReminderFee" = "Frais de rappel";
+"Reminder fee" = "Frais de rappel";
+"Follow-up type 1" = "Type de document de suivi 1";
+"Follow-up type 2" = "Type de document de suivi 2";
+"Follow-up type 3" = "Type de document de suivi 3";
+"Fee 1" = "Frais 1";
+"Fee 2" = "Frais 2";
+"Fee 3" = "Frais 3";
+"When a follow-up of one of these types is created, the fee is recorded as a negative payment on the invoice. Enter the type's name exactly as it appears in the New Follow-up menu. Types not listed here are charged nothing." = "Lorsqu'un document de suivi de l'un de ces types est créé, les frais sont enregistrés comme paiement négatif sur la facture. Saisir le nom du type exactement comme il apparaît dans le menu de création des documents de suivi. Les types qui ne figurent pas ici ne sont pas facturés.";

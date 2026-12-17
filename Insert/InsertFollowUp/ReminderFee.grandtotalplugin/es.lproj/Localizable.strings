@@ -1,0 +1,9 @@
+"ReminderFee" = "Gastos de reclamación";
+"Reminder fee" = "Gastos de reclamación";
+"Follow-up type 1" = "Tipo de documento de seguimiento 1";
+"Follow-up type 2" = "Tipo de documento de seguimiento 2";
+"Follow-up type 3" = "Tipo de documento de seguimiento 3";
+"Fee 1" = "Gastos 1";
+"Fee 2" = "Gastos 2";
+"Fee 3" = "Gastos 3";
+"When a follow-up of one of these types is created, the fee is recorded as a negative payment on the invoice. Enter the type's name exactly as it appears in the New Follow-up menu. Types not listed here are charged nothing." = "Al crear un documento de seguimiento de uno de estos tipos, los gastos se registran como pago negativo en la factura. Introducir el nombre del tipo exactamente como aparece en el menú para crear documentos de seguimiento. A los tipos que no figuran aquí no se les cobra nada.";
