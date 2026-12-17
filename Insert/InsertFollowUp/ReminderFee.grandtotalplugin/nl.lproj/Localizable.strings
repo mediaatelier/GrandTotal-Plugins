@@ -6,4 +6,4 @@
 "Fee 1" = "Kosten 1";
 "Fee 2" = "Kosten 2";
 "Fee 3" = "Kosten 3";
-"When a follow-up of one of these types is created, the fee is recorded as a negative payment on the invoice. Enter the type's name exactly as it appears in the New Follow-up menu. Types not listed here are charged nothing." = "Wanneer een vervolgdocument van een van deze soorten wordt aangemaakt, worden de kosten als negatieve betaling op de factuur geboekt. Voer de naam van de soort precies zo in als in het menu voor nieuwe vervolgdocumenten. Voor soorten die hier niet staan, worden geen kosten berekend.";
+"When a follow-up of one of these types is created, the fee is recorded as a negative payment on the invoice. Enter the type's name as it is in Preferences › Other Documents. Types not listed here are charged nothing." = "Wanneer een vervolgdocument van een van deze soorten wordt aangemaakt, worden de kosten als negatieve betaling op de factuur geboekt. Voer de naam van de soort in zoals die in Voorkeuren › Overige documenten staat. Voor soorten die hier niet staan, worden geen kosten berekend.";
