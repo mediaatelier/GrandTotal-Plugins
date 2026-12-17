@@ -5,7 +5,7 @@
 	<key>CFBundleIdentifier</key>
 	<string>com.mediaatelier.GrandTotal.reminderFee</string>
 	<key>CFBundleVersion</key>
-	<string>1.0</string>
+	<string>1.1</string>
 	<key>Globals</key>
 	<array>
 		<dict>
@@ -71,9 +71,15 @@
 	<string>https://github.com/mediaatelier/GrandTotal-Plugins/raw/master/Insert/InsertFollowUp/ReminderFee.grandtotalplugin.zip</string>
 	<key>copyright</key>
 	<string>© 2026 Stefan Fürst</string>
+	<key>displayNames</key>
+	<dict>
+		<key>pluginsmenu</key>
+		<string>Reminder Fee Settings</string>
+	</dict>
 	<key>types</key>
 	<array>
 		<string>insertFollowUp</string>
+		<string>pluginsmenu</string>
 	</array>
 </dict>
 </plist>

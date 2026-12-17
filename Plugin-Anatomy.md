@@ -110,7 +110,7 @@ A symlink into that folder is enough — GrandTotal resolves symlinks and aliase
 </array>
 ```
 
-Every entry becomes a global variable in the script (`token` in the example). Keys per entry: `name` (required), `label`, `type`, `default`, `width`, plus `options` for `select`. `default` is used until the user changes the setting, without the settings having been opened; for a `number` field give it as a number (`<real>2.5</real>`). Unlike `label` and `placeholder`, `default` is not localized.
+Every entry becomes a global variable in the script (`token` in the example). Keys per entry: `name` (required), `label`, `type`, `default`, `width`, plus `options` for `select`. `default` is used until the user changes the setting, without the settings having been opened; for a `number` field give it as a number (`<real>2.5</real>`). Unlike `label` and `placeholder`, `default` is not localized. In the Plugins menu, a plugin with `Globals` gets a submenu under its entry with a settings button that opens the settings sheet; choosing the entry does not run the script.
 
 | `type` | Field |
 | --- | --- |
